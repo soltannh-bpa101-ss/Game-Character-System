@@ -1,0 +1,14 @@
+C:\Users\sasa123\source\repos\ConsoleApp5\ConsoleApp5\bin\Debug\net10.0\ConsoleApp5.exe
+C:\Users\sasa123\source\repos\ConsoleApp5\ConsoleApp5\bin\Debug\net10.0\ConsoleApp5.deps.json
+C:\Users\sasa123\source\repos\ConsoleApp5\ConsoleApp5\bin\Debug\net10.0\ConsoleApp5.runtimeconfig.json
+C:\Users\sasa123\source\repos\ConsoleApp5\ConsoleApp5\bin\Debug\net10.0\ConsoleApp5.dll
+C:\Users\sasa123\source\repos\ConsoleApp5\ConsoleApp5\bin\Debug\net10.0\ConsoleApp5.pdb
+C:\Users\sasa123\source\repos\ConsoleApp5\ConsoleApp5\obj\Debug\net10.0\ConsoleApp5.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\sasa123\source\repos\ConsoleApp5\ConsoleApp5\obj\Debug\net10.0\ConsoleApp5.AssemblyInfoInputs.cache
+C:\Users\sasa123\source\repos\ConsoleApp5\ConsoleApp5\obj\Debug\net10.0\ConsoleApp5.AssemblyInfo.cs
+C:\Users\sasa123\source\repos\ConsoleApp5\ConsoleApp5\obj\Debug\net10.0\ConsoleApp5.csproj.CoreCompileInputs.cache
+C:\Users\sasa123\source\repos\ConsoleApp5\ConsoleApp5\obj\Debug\net10.0\ConsoleApp5.dll
+C:\Users\sasa123\source\repos\ConsoleApp5\ConsoleApp5\obj\Debug\net10.0\refint\ConsoleApp5.dll
+C:\Users\sasa123\source\repos\ConsoleApp5\ConsoleApp5\obj\Debug\net10.0\ConsoleApp5.pdb
+C:\Users\sasa123\source\repos\ConsoleApp5\ConsoleApp5\obj\Debug\net10.0\ConsoleApp5.genruntimeconfig.cache
+C:\Users\sasa123\source\repos\ConsoleApp5\ConsoleApp5\obj\Debug\net10.0\ref\ConsoleApp5.dll

@@ -1,0 +1,173 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\sasa123\\source\\repos\\ConsoleApp5\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{B465B643-047E-7D71-3550-C82B41BF9B76}|ConsoleApp5\\ConsoleApp5.csproj|c:\\users\\sasa123\\source\\repos\\consoleapp5\\consoleapp5\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B465B643-047E-7D71-3550-C82B41BF9B76}|ConsoleApp5\\ConsoleApp5.csproj|solutionrelative:consoleapp5\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B465B643-047E-7D71-3550-C82B41BF9B76}|ConsoleApp5\\ConsoleApp5.csproj|c:\\users\\sasa123\\source\\repos\\consoleapp5\\consoleapp5\\skill.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B465B643-047E-7D71-3550-C82B41BF9B76}|ConsoleApp5\\ConsoleApp5.csproj|solutionrelative:consoleapp5\\skill.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B465B643-047E-7D71-3550-C82B41BF9B76}|ConsoleApp5\\ConsoleApp5.csproj|c:\\users\\sasa123\\source\\repos\\consoleapp5\\consoleapp5\\fireball.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B465B643-047E-7D71-3550-C82B41BF9B76}|ConsoleApp5\\ConsoleApp5.csproj|solutionrelative:consoleapp5\\fireball.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B465B643-047E-7D71-3550-C82B41BF9B76}|ConsoleApp5\\ConsoleApp5.csproj|c:\\users\\sasa123\\source\\repos\\consoleapp5\\consoleapp5\\heal.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B465B643-047E-7D71-3550-C82B41BF9B76}|ConsoleApp5\\ConsoleApp5.csproj|solutionrelative:consoleapp5\\heal.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B465B643-047E-7D71-3550-C82B41BF9B76}|ConsoleApp5\\ConsoleApp5.csproj|c:\\users\\sasa123\\source\\repos\\consoleapp5\\consoleapp5\\character.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B465B643-047E-7D71-3550-C82B41BF9B76}|ConsoleApp5\\ConsoleApp5.csproj|solutionrelative:consoleapp5\\character.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B465B643-047E-7D71-3550-C82B41BF9B76}|ConsoleApp5\\ConsoleApp5.csproj|c:\\users\\sasa123\\source\\repos\\consoleapp5\\consoleapp5\\warrior.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B465B643-047E-7D71-3550-C82B41BF9B76}|ConsoleApp5\\ConsoleApp5.csproj|solutionrelative:consoleapp5\\warrior.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B465B643-047E-7D71-3550-C82B41BF9B76}|ConsoleApp5\\ConsoleApp5.csproj|c:\\users\\sasa123\\source\\repos\\consoleapp5\\consoleapp5\\mage.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B465B643-047E-7D71-3550-C82B41BF9B76}|ConsoleApp5\\ConsoleApp5.csproj|solutionrelative:consoleapp5\\mage.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B465B643-047E-7D71-3550-C82B41BF9B76}|ConsoleApp5\\ConsoleApp5.csproj|c:\\users\\sasa123\\source\\repos\\consoleapp5\\consoleapp5\\archer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B465B643-047E-7D71-3550-C82B41BF9B76}|ConsoleApp5\\ConsoleApp5.csproj|solutionrelative:consoleapp5\\archer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B465B643-047E-7D71-3550-C82B41BF9B76}|ConsoleApp5\\ConsoleApp5.csproj|c:\\users\\sasa123\\source\\repos\\consoleapp5\\consoleapp5\\powerstrike.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B465B643-047E-7D71-3550-C82B41BF9B76}|ConsoleApp5\\ConsoleApp5.csproj|solutionrelative:consoleapp5\\powerstrike.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 8,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "PowerStrike.cs",
+              "DocumentMoniker": "C:\\Users\\sasa123\\source\\repos\\ConsoleApp5\\ConsoleApp5\\PowerStrike.cs",
+              "RelativeDocumentMoniker": "ConsoleApp5\\PowerStrike.cs",
+              "ToolTip": "C:\\Users\\sasa123\\source\\repos\\ConsoleApp5\\ConsoleApp5\\PowerStrike.cs",
+              "RelativeToolTip": "ConsoleApp5\\PowerStrike.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAA0AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-31T20:06:41.573Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "Archer.cs",
+              "DocumentMoniker": "C:\\Users\\sasa123\\source\\repos\\ConsoleApp5\\ConsoleApp5\\Archer.cs",
+              "RelativeDocumentMoniker": "ConsoleApp5\\Archer.cs",
+              "ToolTip": "C:\\Users\\sasa123\\source\\repos\\ConsoleApp5\\ConsoleApp5\\Archer.cs",
+              "RelativeToolTip": "ConsoleApp5\\Archer.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAABAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-31T18:46:54.154Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "Mage.cs",
+              "DocumentMoniker": "C:\\Users\\sasa123\\source\\repos\\ConsoleApp5\\ConsoleApp5\\Mage.cs",
+              "RelativeDocumentMoniker": "ConsoleApp5\\Mage.cs",
+              "ToolTip": "C:\\Users\\sasa123\\source\\repos\\ConsoleApp5\\ConsoleApp5\\Mage.cs",
+              "RelativeToolTip": "ConsoleApp5\\Mage.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAABHAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-31T18:46:23.152Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Warrior.cs",
+              "DocumentMoniker": "C:\\Users\\sasa123\\source\\repos\\ConsoleApp5\\ConsoleApp5\\Warrior.cs",
+              "RelativeDocumentMoniker": "ConsoleApp5\\Warrior.cs",
+              "ToolTip": "C:\\Users\\sasa123\\source\\repos\\ConsoleApp5\\ConsoleApp5\\Warrior.cs",
+              "RelativeToolTip": "ConsoleApp5\\Warrior.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAABBAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-31T18:45:47.631Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Character.cs",
+              "DocumentMoniker": "C:\\Users\\sasa123\\source\\repos\\ConsoleApp5\\ConsoleApp5\\Character.cs",
+              "RelativeDocumentMoniker": "ConsoleApp5\\Character.cs",
+              "ToolTip": "C:\\Users\\sasa123\\source\\repos\\ConsoleApp5\\ConsoleApp5\\Character.cs",
+              "RelativeToolTip": "ConsoleApp5\\Character.cs",
+              "ViewState": "AgIAAD4AAAAAAAAAAAAqwEYAAAA3AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-31T18:44:29.816Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Heal.cs",
+              "DocumentMoniker": "C:\\Users\\sasa123\\source\\repos\\ConsoleApp5\\ConsoleApp5\\Heal.cs",
+              "RelativeDocumentMoniker": "ConsoleApp5\\Heal.cs",
+              "ToolTip": "C:\\Users\\sasa123\\source\\repos\\ConsoleApp5\\ConsoleApp5\\Heal.cs",
+              "RelativeToolTip": "ConsoleApp5\\Heal.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAA0AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-31T18:43:30.299Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Fireball.cs",
+              "DocumentMoniker": "C:\\Users\\sasa123\\source\\repos\\ConsoleApp5\\ConsoleApp5\\Fireball.cs",
+              "RelativeDocumentMoniker": "ConsoleApp5\\Fireball.cs",
+              "ToolTip": "C:\\Users\\sasa123\\source\\repos\\ConsoleApp5\\ConsoleApp5\\Fireball.cs",
+              "RelativeToolTip": "ConsoleApp5\\Fireball.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAA0AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-31T18:43:02.331Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Skill.cs",
+              "DocumentMoniker": "C:\\Users\\sasa123\\source\\repos\\ConsoleApp5\\ConsoleApp5\\Skill.cs",
+              "RelativeDocumentMoniker": "ConsoleApp5\\Skill.cs",
+              "ToolTip": "C:\\Users\\sasa123\\source\\repos\\ConsoleApp5\\ConsoleApp5\\Skill.cs",
+              "RelativeToolTip": "ConsoleApp5\\Skill.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-31T18:42:04.208Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\sasa123\\source\\repos\\ConsoleApp5\\ConsoleApp5\\Program.cs",
+              "RelativeDocumentMoniker": "ConsoleApp5\\Program.cs",
+              "ToolTip": "C:\\Users\\sasa123\\source\\repos\\ConsoleApp5\\ConsoleApp5\\Program.cs",
+              "RelativeToolTip": "ConsoleApp5\\Program.cs",
+              "ViewState": "AgIAACwAAAAAAAAAAAAAAAEAAAASAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-31T18:41:28.513Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

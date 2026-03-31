@@ -1,0 +1,6 @@
+Sealed class elə classdirki ondan başqa heç bir class törəyib miras ala bilməz
+
+
+
+
+ abstraction ümumi bir şablon yaratmaqdır onun birbaşa özündən obyekt  yaratmaq qadağandır  miras alan hər bir alt-class boş metodları mütləq özünə uyğun şəkildə doldurmalıdır".
